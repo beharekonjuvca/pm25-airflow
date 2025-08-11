@@ -17,3 +17,17 @@ It uploads datasets to AWS S3 and sends email notifications when workflows succe
 ---
 
 ## Project Structure
+dags/ # Airflow DAGs for ingestion
+data_files/ # Local CSV files for manual uploads
+docker-compose.yaml # Docker setup for Airflow
+
+---
+
+## Requirements
+- Docker & Docker Compose
+- AWS S3 bucket
+- `.env` file containing credentials:
+```env
+AWS_ACCESS_KEY_ID=your_access_key
+AWS_SECRET_ACCESS_KEY=your_secret_key
+EMAIL_RECEIVER=youremail@example.com
