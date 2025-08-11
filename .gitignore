@@ -1,0 +1,36 @@
+docker-compose.yaml
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Airflow
+logs/
+dags/__pycache__/
+plugins/__pycache__/
+airflow.cfg
+
+# Local data files
+data_files/
+*.csv
+
+# Env files (secrets)
+.env
+.env*
+
+# Docker
+docker-compose.override.yml
+*.pid
+*.log
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+venv/
+ENV/
+env/
+.venv/
